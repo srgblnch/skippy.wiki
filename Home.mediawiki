@@ -1,0 +1,3 @@
+Welcome to the skippy wiki! Besides the info in the README and the info in the tex file of the doc directory, here are posted a few elements that will be nice to check as documentation.
+
+* [[versioning rules]]
