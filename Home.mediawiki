@@ -2,3 +2,4 @@ Welcome to the skippy wiki! Besides the info in the README and the info in the t
 
 * [[versioning rules]]
 * [[Bugfix howto]]
+* [[feature request]]
